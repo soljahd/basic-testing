@@ -5,11 +5,12 @@
 ---
 
 ### Prerequisites
-1. Install [Node.js](https://nodejs.org/en/download/)   
+
+1. Install [Node.js](https://nodejs.org/en/download/)
 2. Fork this repository: https://github.com/AlreadyBored/basic-testing
-3. Clone your newly created repo locally: https://github.com/<%your_github_username%>/basic-testing/  
-4. Go to folder `basic-testing`  
-5. To install all dependencies use [`npm install`](https://docs.npmjs.com/cli/install)  
+3. Clone your newly created repo locally: https://github.com/<%your_github_username%>/basic-testing/
+4. Go to folder `basic-testing`
+5. To install all dependencies use [`npm install`](https://docs.npmjs.com/cli/install)
 6. Run **test scripts** in command line.
 7. You will see the number of skipped, passing and failing tests.
 
@@ -28,6 +29,7 @@ $ npm run test:verbose
 ---
 
 #### Notes
+
 1. We recommend you to use Node.js of version 24.x.x (24.10.0 or upper) LTS. If you use any of features, that does not supported by Node.js 24, there may be problems with task submit.
 2. Please, be sure that each of your tests is limited to 30 sec.
 3. Please, be sure you don't have any linter/TS compiler errors.
@@ -35,7 +37,8 @@ $ npm run test:verbose
 ---
 
 ## General task description
-Your task is to write unit tests for code, provided in file `index.ts`. 
+
+Your task is to write unit tests for code, provided in file `index.ts`.
 
 ---
 
@@ -49,12 +52,11 @@ Write your tests in `src/01-simple-tests/index.test.ts`.
 
 ### **Table tests**
 
-Your task is to rewrite the tests written in the previous task using the table-driven testing approach, utilizing the appropriate Jest API.
+Your task is to rewrite the tests written in the previous task using the table-driven testing approach, utilizing the appropriate Vitest API.
 
 Write your tests in `src/02-table-tests/index.test.ts`.
 
 ---
-
 
 ### **Error handling & async**
 
@@ -74,7 +76,7 @@ Write your tests in `src/04-test-class/index.test.ts`.
 
 ### **Partial mocking**
 
-Your task is to utilize the Jest API to partially mock the contents of a module.
+Your task is to utilize the Vitest API to partially mock the contents of a module.
 
 Write your tests in `src/05-partial-mocking/index.test.ts`.
 
@@ -98,7 +100,7 @@ Write your tests in `src/07-mocking-lib-api/index.test.ts`.
 
 ### **Snapshot testing**
 
-Your task is to use snapshot testing with Jest and compare it to regular comparison testing.
+Your task is to use snapshot testing with Vitest and compare it to regular comparison testing.
 
 Write your tests in `src/08-snapshot-testing/index.test.ts`.
 
