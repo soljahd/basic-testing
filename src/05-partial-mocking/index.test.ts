@@ -1,13 +1,13 @@
 // Uncomment the code below and write your tests
-// import { mockOne, mockTwo, mockThree, unmockedFunction } from './index';
+// import { mockOne, mockTwo, mockThree, unmockedFunction } from './index.js';
 
-jest.mock('./index', () => {
-  // const originalModule = jest.requireActual<typeof import('./index')>('./index');
+vi.mock('./index.js', async () => {
+  // const originalModule = await vi.importActual<typeof import('./index.js')>('./index.js');
 });
 
 describe('partial mocking', () => {
   afterAll(() => {
-    jest.unmock('./index');
+    vi.doUnmock('./index.js');
   });
 
   test('mockOne, mockTwo, mockThree should not log into console', () => {

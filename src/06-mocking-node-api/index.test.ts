@@ -1,13 +1,13 @@
 // Uncomment the code below and write your tests
-// import { readFileAsynchronously, doStuffByTimeout, doStuffByInterval } from '.';
+// import { readFileAsynchronously, doStuffByTimeout, doStuffByInterval } from './index.js';
 
 describe('doStuffByTimeout', () => {
   beforeAll(() => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
   });
 
   afterAll(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   test('should set timeout with provided callback and timeout', () => {
@@ -21,11 +21,11 @@ describe('doStuffByTimeout', () => {
 
 describe('doStuffByInterval', () => {
   beforeAll(() => {
-    jest.useFakeTimers();
+    vi.useFakeTimers();
   });
 
   afterAll(() => {
-    jest.useRealTimers();
+    vi.useRealTimers();
   });
 
   test('should set interval with provided callback and timeout', () => {

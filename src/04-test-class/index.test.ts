@@ -1,5 +1,5 @@
 // Uncomment the code below and write your tests
-// import { getBankAccount } from '.';
+// import { getBankAccount } from './index.js';
 
 describe('BankAccount', () => {
   test('should create account with initial balance', () => {
